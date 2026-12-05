@@ -1,0 +1,43 @@
+{
+  "title": "A 12-Element Rank-3 Oriented Matroid with a Disconnected Realization Space (Lean 4)",
+  "description": "Machine-checked Lean 4.35.0 formalization constructing a realizable simple rank-3 oriented matroid on 12 elements whose Tsukamoto realization space, positive quotient realization space, and signed-automorphism relabeling quotient are disconnected, with trivial signed automorphism group. Lowers Tsukamoto's (Discrete & Computational Geometry 49(2), 2013; doi:10.1007/s00454-012-9456-y; arXiv:1201.2560) 13-element upper bound on Ringel's (1956) isotopy problem to 12 elements. The Palomar Comparator-checked headline theorem DisconnectedRealizationSpace.exists_twelve_point_disconnected_realization_space uses only propext, Classical.choice, and Quot.sound with zero sorry outside Challenge.lean and zero native_decide.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Tanaka, Toru",
+      "orcid": "0009-0000-1892-9641"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "oriented matroids",
+    "realization space",
+    "Ringel isotopy problem",
+    "chirotope",
+    "discrete geometry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/s00454-012-9456-y",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/bf01166556",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/CBO9780511586507",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/9781009494076",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}
